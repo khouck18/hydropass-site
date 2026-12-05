@@ -7,6 +7,7 @@ Disallow: /conversation
 Disallow: /forgot-password
 Disallow: /host
 Disallow: /hosting
+Disallow: /join
 Disallow: /login
 Disallow: /messages
 Disallow: /notifications
