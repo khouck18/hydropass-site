@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.thehydropass.app",
+      "sha256_cert_fingerprints": [
+        "AD:08:57:81:55:35:B7:00:F0:E9:35:3D:7B:C9:80:57:86:73:09:06:9F:CB:6D:E6:C3:4E:B6:20:14:26:F7:DB"
+      ]
+    }
+  }
+]
