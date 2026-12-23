@@ -1,0 +1,2 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"FRAME_ASPECT",{enumerable:!0,get:function(){return t}}),e.framePosition=function(t){const n=Math.round(1e3*Math.min(1,Math.max(0,t??.5)))/10;return`${n}% ${n}%`};const t=1.5},1080,[]);
+(function(){var s=typeof document!=="undefined"&&document.currentScript;if(s&&s.namespaceURI==="http://www.w3.org/1999/xhtml"&&s.tagName==="SCRIPT"&&typeof s.src==="string"&&s.src){var k="__expo_chunk_completion__";(globalThis[k]||(globalThis[k]=new Set())).add(s.src);}})();
